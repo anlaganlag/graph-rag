@@ -1,0 +1,13 @@
+jupyter
+networkx
+matplotlib
+numpy
+sentence-transformers
+transformers
+scikit-learn
+openai
+spacy
+
+
+markitdown
+python-dotenv
